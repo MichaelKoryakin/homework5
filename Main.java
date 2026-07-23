@@ -79,6 +79,7 @@ public class Main {
             case 11:
                 System.out.println("Сейчас сезон осени");
                 break;
+            // -------- Закончено --------
         }
     }
 }
