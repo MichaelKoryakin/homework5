@@ -79,6 +79,9 @@ public class Main {
             case 11:
                 System.out.println("Сейчас сезон осени");
                 break;
+            default:
+                System.out.println("Такого месяца не существует");
+                break;
             // -------- Закончено --------
         }
     }
